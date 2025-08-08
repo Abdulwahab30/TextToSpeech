@@ -1,0 +1,16 @@
+E:\Abdul_Wahab\Radar\Codes\TextToSpeechDemo\TextToSpeechDemo\bin\Debug\TextToSpeechDemo.exe.config
+E:\Abdul_Wahab\Radar\Codes\TextToSpeechDemo\TextToSpeechDemo\bin\Debug\TextToSpeechDemo.exe
+E:\Abdul_Wahab\Radar\Codes\TextToSpeechDemo\TextToSpeechDemo\bin\Debug\TextToSpeechDemo.pdb
+E:\Abdul_Wahab\Radar\Codes\TextToSpeechDemo\TextToSpeechDemo\obj\Debug\TextToSpeechDemo.csproj.AssemblyReference.cache
+E:\Abdul_Wahab\Radar\Codes\TextToSpeechDemo\TextToSpeechDemo\obj\Debug\MainWindow.g.cs
+E:\Abdul_Wahab\Radar\Codes\TextToSpeechDemo\TextToSpeechDemo\obj\Debug\App.g.cs
+E:\Abdul_Wahab\Radar\Codes\TextToSpeechDemo\TextToSpeechDemo\obj\Debug\TextToSpeechDemo_MarkupCompile.cache
+E:\Abdul_Wahab\Radar\Codes\TextToSpeechDemo\TextToSpeechDemo\obj\Debug\TextToSpeechDemo_MarkupCompile.lref
+E:\Abdul_Wahab\Radar\Codes\TextToSpeechDemo\TextToSpeechDemo\obj\Debug\MainWindow.baml
+E:\Abdul_Wahab\Radar\Codes\TextToSpeechDemo\TextToSpeechDemo\obj\Debug\TextToSpeechDemo.g.resources
+E:\Abdul_Wahab\Radar\Codes\TextToSpeechDemo\TextToSpeechDemo\obj\Debug\TextToSpeechDemo.Properties.Resources.resources
+E:\Abdul_Wahab\Radar\Codes\TextToSpeechDemo\TextToSpeechDemo\obj\Debug\TextToSpeechDemo.csproj.GenerateResource.cache
+E:\Abdul_Wahab\Radar\Codes\TextToSpeechDemo\TextToSpeechDemo\obj\Debug\TextToSpeechDemo.csproj.CoreCompileInputs.cache
+E:\Abdul_Wahab\Radar\Codes\TextToSpeechDemo\TextToSpeechDemo\obj\Debug\TextToSpeechDemo.exe
+E:\Abdul_Wahab\Radar\Codes\TextToSpeechDemo\TextToSpeechDemo\obj\Debug\TextToSpeechDemo.pdb
+E:\Abdul_Wahab\Radar\Codes\TextToSpeechDemo\TextToSpeechDemo\obj\Debug\TextToSpeechDemo.exe.config
